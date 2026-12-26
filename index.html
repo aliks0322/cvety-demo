@@ -414,6 +414,8 @@
     .bar .v-btn { font-size: .95rem; }
     .v-label, .sb__step, .close__meta b, .price__rows .sum small { font-size: .95rem; }
   }
+  .foot__policy { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; transition: color .16s ease; }
+  .foot__policy:hover, .foot__policy:focus-visible { color: var(--v-accent); }
 </style>
 </head>
 <body>
@@ -842,6 +844,7 @@
         <footer class="foot">
           <span>{{компания}} · {{город}}</span>
           <span class="foot__more">Букеты с доставкой, цветочные композиции, свадебные букеты, игрушки</span>
+          <a class="foot__policy" href="policy.html">Политика обработки персональных данных</a>
         </footer>
       </div>
     </section>
